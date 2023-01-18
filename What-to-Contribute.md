@@ -13,5 +13,6 @@
  - [ ] Creating a issue template
  - [ ] Adding forward and back arrow options to readers
  - [ ] Fixing the app icon on android (the auto generator seems to be messing something up)
+ - [ ] Adding more info to the wiki
 
 If you want to contact me, please message me on discord or on element/matrix. I will also respond to emails but they are less ideal
