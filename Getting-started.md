@@ -16,4 +16,4 @@ Once the Flutter SDK is installed, you will need to set the path to the Flutter 
 
 Finally, you will need to install the Dart SDK. You can do this by following the instructions on the [Dart website](https://dart.dev/get-dart).
 
-Once you have completed these steps, you are now ready to start setting up the emulators
+Once you have completed these steps, you are now ready to start setting up the emulator
