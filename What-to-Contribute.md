@@ -9,10 +9,12 @@
  - [ ] The `README.md` file needs pictures and to be more user friendly. If you want to, this is a great way to contribute and can be done easily 
  - [ ] Adding a "Thanks To" section or something like that to credit the dependencies, their authors and licenses (I know this should already be done but I have been lazy about doing it)
  - [ ] Updating the actions to properly build on both iOS and android on pushes (contact me for more info if needed)
- - [ ] Implementing a search bar
+ - [X] Implementing a search bar
+    - [ ] Improve fuzzy search functionality
  - [ ] Creating a issue template
  - [ ] Adding forward and back arrow options to readers
  - [ ] Fixing the app icon on android (the auto generator seems to be messing something up)
  - [ ] Adding more info to the wiki
+ - [ ] add epub file resuming support (see [here](https://github.com/Kara-Zor-El/JellyBook/issues/19) for more details)
 
 If you want to contact me, please message me on discord or on element/matrix. I will also respond to emails but they are less ideal
